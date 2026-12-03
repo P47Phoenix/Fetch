@@ -51,7 +51,7 @@ encoding_rs = { version = "=0.8.41", default-features = false }
 
 [dev-dependencies]
 # url: dev-dependency only, reference parser for the A-3b differential test (architect N2). Same version reqwest resolves.
-url = "=2.5.8"
+url = "=2.5.9"
 # Test-only, not shipped, not counted against NFR-05: the stdout-purity integration test speaks JSON-RPC.
 serde_json = "1"
 
