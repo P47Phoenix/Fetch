@@ -14,9 +14,9 @@
   },
   "arm64-gnu": {
     "idle_kB": 4264.0,
-    "peak_kB": 5580.0,
-    "updated_from_run": "47645883562",
-    "updated_utc": "2026-12-06T12:10:11.764Z"
+    "peak_kB": 5644.0,
+    "updated_from_run": "47828898251",
+    "updated_utc": "2026-12-07T13:37:43.053Z"
   },
   "arm64-musl": {
     "idle_kB": 2392.0,
