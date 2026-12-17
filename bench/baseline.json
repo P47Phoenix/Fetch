@@ -13,10 +13,10 @@
     "updated_utc": "2026-12-15T23:19:03.449Z"
   },
   "arm64-gnu": {
-    "idle_kB": 4264.0,
-    "peak_kB": 5608.0,
-    "updated_from_run": "49817912348",
-    "updated_utc": "2026-12-16T14:38:32.990Z"
+    "idle_kB": 4262.0,
+    "peak_kB": 5616.0,
+    "updated_from_run": "50023716810",
+    "updated_utc": "2026-12-17T10:04:24.402Z"
   },
   "arm64-musl": {
     "idle_kB": 2392.0,
