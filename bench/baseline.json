@@ -7,10 +7,10 @@
     "updated_utc": "2026-12-19T09:29:08.674Z"
   },
   "amd64-musl": {
-    "idle_kB": 2966.0,
-    "peak_kB": 4856.0,
-    "updated_from_run": "50469018258",
-    "updated_utc": "2026-12-19T09:29:21.896Z"
+    "idle_kB": 2964.0,
+    "peak_kB": 5052.0,
+    "updated_from_run": "50606665809",
+    "updated_utc": "2026-12-20T09:37:44.926Z"
   },
   "arm64-gnu": {
     "idle_kB": 4264.0,
