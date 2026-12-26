@@ -8,9 +8,9 @@
   },
   "amd64-musl": {
     "idle_kB": 2964.0,
-    "peak_kB": 4792.0,
-    "updated_from_run": "51030069398",
-    "updated_utc": "2026-12-22T10:26:39.453Z"
+    "peak_kB": 4988.0,
+    "updated_from_run": "51930928200",
+    "updated_utc": "2026-12-26T10:13:37.490Z"
   },
   "arm64-gnu": {
     "idle_kB": 4262.0,
