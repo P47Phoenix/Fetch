@@ -20,8 +20,8 @@
   },
   "arm64-musl": {
     "idle_kB": 2456.0,
-    "peak_kB": 4484.0,
-    "updated_from_run": "51563753592",
-    "updated_utc": "2026-12-24T10:37:43.507Z"
+    "peak_kB": 4548.0,
+    "updated_from_run": "51930928200",
+    "updated_utc": "2026-12-26T10:13:48.563Z"
   }
 }
